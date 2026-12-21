@@ -3,7 +3,7 @@
 **Çoklu Görüntü Dönüşümü ve Adaptif Özellik Füzyonu ile Ağ Saldırılarının Tespit Edilmesi**
 (CICIDS2017 + ResNet18; RGB / GAF / RP görüntüleri; Concatenation, Equal Weight ve Adaptive füzyon; LightGBM ve CatBoost ile karşılaştırma)
 
-Grup: Serdar Kafalı (23181616773), Enes Yılmaz (23181616025), Ali Akpınar (23181616036)
+Hazırlayan: Serdar Kafalı (23181616773)
 
 ## Veri
 CICIDS2017 *GeneratedLabelledFlows* (8 CSV): https://www.unb.ca/cic/datasets/ids-2017.html

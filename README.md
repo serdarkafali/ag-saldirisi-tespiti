@@ -24,5 +24,11 @@ Her defter ayrı bir çıktı klasörüne yazar, sonuçlar birbirine karışmaz.
 Önerilen sıra: Tam_Taslak → C1 → Kanit → Ek_Agirlikli → Sizinti_Analizi → Botnet_Teshis.
 Veri bölme tohumu 42 sabit tutulmalıdır (aynı pencereler ve bölümler için).
 
+## Ekler (rapordaki ek listeler)
+- `sonuclar/pencere_listesi.csv`: her pencerenin kimliği (wid), sınıfı, dosyası, başlangıç zamanı ve kümesi (eğitim/doğrulama/test)
+- `sonuclar/rapor_tablolari.xlsx`: ana koşunun tüm rapor tabloları
+- `sekiller/`: gerçek örnek görüntüler, füzyon ağırlıkları, eğitim eğrisi, karışıklık matrisleri
+- Eğitim ayarları: her defterin başındaki `AYAR` sözlüğü
+
 ## Kısa sonuç
 Ana koşuda adaptif füzyon çok sınıflı Macro F1 = 0,9847 verdi, fakat bu yalnızca 9 Botnet test penceresinin bulunmasından geldi ve 3 tohumda tekrarlanmadı (0,849 ± 0,127; RGB 0,844 ± 0,004; LightGBM 0,846). Ayrıntılar proje raporundadır.

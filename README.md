@@ -14,6 +14,7 @@ CSV dosyalarını Google Drive'da `BMT426/CICIDS2017/TrafficLabelling_` klasör�
 | Klasör | İçerik |
 |---|---|
 | `defterler/` | Google Colab defterleri, **çalıştırıldıkları çıktılarla birlikte** |
+| `python/` | Aynı kodların düz Python (.py) hali, defterlerden birebir çıkarıldı |
 | `cikti_tam_taslak/` | **Ana koşu** (taslağa tam uyumlu): 35 deney sonucu, rapor tabloları, şekiller |
 | `cikti_tam_taslak_C1/` | GAF/RP tek özellikli (C=1) karşılaştırma |
 | `cikti_kanit/` | 3 model tohumuyla tekrar (42, 7, 123), sızıntı ve pencere süresi analizleri |

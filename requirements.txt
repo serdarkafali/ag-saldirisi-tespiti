@@ -1,0 +1,12 @@
+# Deneylerin çalıştığı Google Colab ortamındaki sürümler (cikti_tam_taslak/tablolar/T5_ortam.json)
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+catboost==1.2.10
+xgboost==3.4.1
+matplotlib==3.10.0
+scipy
+openpyxl

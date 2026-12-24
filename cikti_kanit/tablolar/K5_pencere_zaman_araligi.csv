@@ -1,0 +1,9 @@
+Kategori,Pencere,Medyan süre (dk),%90 süre (dk),En uzun (dk)
+Botnet,61,1.0,8.0,32.0
+Brute Force,373,0.0,1.0,2.0
+DDoS,4000,0.0,0.0,1.0
+Diğer,1,77.0,77.0,77.0
+DoS,6230,0.0,0.0,47.0
+Normal,8000,0.0,0.02,3.0
+PortScan,3747,0.0,0.0,50.0
+Web Attack,67,1.0,1.0,7.0

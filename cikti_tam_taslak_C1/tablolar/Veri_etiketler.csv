@@ -1,0 +1,16 @@
+Kategori,Label,Akış sayısı
+Botnet,Bot,1954
+Brute Force,FTP-Patator,6878
+Brute Force,SSH-Patator,5098
+DDoS,DDoS,128023
+Diğer,Infiltration,36
+Diğer,Heartbleed,11
+DoS,DoS Hulk,178179
+DoS,DoS GoldenEye,10282
+DoS,DoS slowloris,5685
+DoS,DoS Slowhttptest,5263
+Normal,BENIGN,2248403
+PortScan,PortScan,119922
+Web Attack,Web Attack - Brute Force,1507
+Web Attack,Web Attack - XSS,652
+Web Attack,Web Attack - Sql Injection,21

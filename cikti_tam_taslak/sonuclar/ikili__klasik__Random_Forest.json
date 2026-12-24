@@ -1,0 +1,28 @@
+{
+ "gorev": "ikili",
+ "omurga": "klasik",
+ "ad": "Random Forest",
+ "Accuracy": 0.9931750741839762,
+ "Precision": 0.99907019990702,
+ "Recall": 0.9903225806451613,
+ "F1": 0.9946771580652627,
+ "Macro F1": 0.9925845484414779,
+ "FPR": 0.0016666666666666668,
+ "cm": [
+  [
+   1198,
+   2
+  ],
+  [
+   21,
+   2149
+  ]
+ ],
+ "siniflar": [
+  "Normal",
+  "Saldırı"
+ ],
+ "egitim_suresi_s": 6.354891910999868,
+ "tahmin_suresi_ms": 0.02979291988141525,
+ "donusum_suresi_ms": 0.008924041371871687
+}

@@ -1,0 +1,5 @@
+Deney,Accuracy,Macro F1,Botnet doğru,Web Attack doğru,Not
+"D1 pencere istatistiği, 12 ortak özellik",0.9905,0.8456,0/9,10/10,
+"D2 pencere istatistiği, tüm özellikler",0.9896,0.8283,0/9,10/10,
+"D3 akış düzeyi, 12 ortak özellik",0.9798,0.8461,0/9,10/10,0.0% akış Botnet bulundu
+"D4 akış düzeyi, tüm özellikler",0.9967,0.8563,0/9,10/10,0.0% akış Botnet bulundu

@@ -1,0 +1,16 @@
+Özellik,Önem payı (%),Ortak 12 içinde mi
+Destination Port,66.3,True
+Bwd Packet Length Mean,20.5,False
+Init_Win_bytes_backward,6.7,False
+Init_Win_bytes_forward,4.8,True
+Bwd Packets/s,0.3,False
+Fwd Packet Length Max,0.3,False
+Total Length of Fwd Packets,0.2,True
+Flow IAT Min,0.1,False
+Flow Bytes/s,0.1,False
+Flow Duration,0.1,True
+Average Packet Size,0.1,True
+Bwd IAT Min,0.1,False
+Active Min,0.1,False
+Active Max,0.1,False
+Flow Packets/s,0.1,True

@@ -1,0 +1,13 @@
+Kanal,Özellik
+R,Total Length of Fwd Packets
+R,Total Length of Bwd Packets
+R,Packet Length Mean
+R,Average Packet Size
+G,Flow Duration
+G,Flow IAT Mean
+G,Flow IAT Std
+G,Flow Packets/s
+B,Destination Port
+B,SYN Flag Count
+B,ACK Flag Count
+B,Init_Win_bytes_forward

@@ -1,0 +1,7 @@
+Yöntem,Kayıp,Kosu,Acc,MacroF1
+RGB,agirliksiz (ana),2,0.9956,0.8457
+RGB,sinif agirlikli (ek),2,0.9899,0.7785
+Concatenation Fusion,agirliksiz (ana),2,0.9956,0.8381
+Concatenation Fusion,sinif agirlikli (ek),2,0.9955,0.8397
+Adaptive Fusion,agirliksiz (ana),2,0.9967,0.9076
+Adaptive Fusion,sinif agirlikli (ek),2,0.9892,0.8813

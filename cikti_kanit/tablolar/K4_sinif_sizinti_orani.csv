@@ -1,0 +1,8 @@
+Kategori,Test penceresi,Ortalama oran,Medyan oran
+Botnet,9,0.0,0.0
+Brute Force,56,0.013,0.0
+DDoS,600,0.773,1.0
+DoS,933,1.0,1.0
+Normal,1200,0.209,0.156
+PortScan,562,0.008,0.0
+Web Attack,10,1.0,1.0

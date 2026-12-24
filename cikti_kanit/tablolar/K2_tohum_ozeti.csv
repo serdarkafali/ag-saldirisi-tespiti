@@ -1,0 +1,7 @@
+Yöntem,Kosu,Acc_ort,Acc_std,MacroF1_ort,MacroF1_std,MacroF1_min,MacroF1_max,Botnet_ort,WebAttack_ort
+RGB (ResNet18),3,0.9955,0.0005,0.8442,0.0039,0.8411,0.8486,0.0,10.0
+Concatenation Fusion (ResNet18),3,0.996,0.0006,0.844,0.0133,0.8295,0.8557,0.0,9.6667
+Equal Weight Fusion (ResNet18),3,0.9945,0.0032,0.8328,0.0287,0.7996,0.8495,0.0,9.6667
+Adaptive Fusion (ResNet18),3,0.9881,0.015,0.849,0.1274,0.732,0.9847,3.0,9.6667
+LightGBM,3,0.9905,0.0,0.8456,0.0,0.8456,0.8456,0.0,10.0
+CatBoost,3,0.9907,0.0005,0.8473,0.0037,0.845,0.8516,0.0,9.6667

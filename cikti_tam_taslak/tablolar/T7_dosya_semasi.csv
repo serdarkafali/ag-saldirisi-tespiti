@@ -1,0 +1,9 @@
+Dosya,Sütun sayısı,Timestamp var,Flow ID var,Source IP var,Label var
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,85,True,True,True,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,85,True,True,True,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,85,True,True,True,True
+Monday-WorkingHours.pcap_ISCX.csv,85,True,True,True,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,85,True,True,True,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,85,True,True,True,True
+Tuesday-WorkingHours.pcap_ISCX.csv,85,True,True,True,True
+Wednesday-workingHours.pcap_ISCX.csv,85,True,True,True,True

@@ -1,0 +1,4 @@
+Yöntem,Accuracy,Precision,Recall,Macro F1
+RGB + CNN,0.9941,0.9914,0.9941,0.8524
+GAF + CNN,0.922,0.9402,0.922,0.7946
+RP + CNN,0.9463,0.9461,0.9463,0.7947

@@ -1,0 +1,7 @@
+Yöntem,Accuracy,Macro F1,FPR
+LightGBM,0.9905,0.8456,0.0008
+CatBoost,0.9908,0.845,0.0025
+Random Forest,0.9902,0.8447,0.0008
+XGBoost,0.9908,0.8379,0.0008
+En başarılı tek görüntü modeli (GAF),0.9947,0.8472,0.0017
+Önerilen adaptif füzyon,0.9979,0.9847,0.0017

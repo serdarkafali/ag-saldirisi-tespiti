@@ -1,0 +1,4 @@
+Yöntem,Accuracy,Precision,Recall,Macro F1
+Concatenation Fusion,0.9454,0.9496,0.9454,0.9249
+Equal Weight Fusion,0.995,0.9925,0.995,0.8359
+Adaptive Fusion,0.9961,0.9935,0.9961,0.8493

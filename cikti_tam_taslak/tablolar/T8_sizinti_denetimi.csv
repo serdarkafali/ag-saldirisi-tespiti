@@ -1,0 +1,4 @@
+Küme çifti,Ortak Flow ID sayısı,Hedef kümedeki akışlardan kaynak kümede de bulunanlar (%)
+egitim ↔ dogrulama,22673,49.55
+egitim ↔ test,23575,49.35
+dogrulama ↔ test,17539,39.5

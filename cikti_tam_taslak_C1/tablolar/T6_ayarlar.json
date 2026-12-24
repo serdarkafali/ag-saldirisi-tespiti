@@ -1,0 +1,63 @@
+{
+ "VERI_KLASORU": "/content/drive/MyDrive/BMT426/CICIDS2017/TrafficLabelling_",
+ "CIKTI_KLASORU": "/content/drive/MyDrive/BMT426/cikti_tam_taslak_C1",
+ "PENCERE": 32,
+ "PENCERE_MODU": "sinif_ici",
+ "SINIF_BASINA_MAKS_PENCERE": 8000,
+ "MIN_PENCERE": 30,
+ "ORAN": [
+  0.7,
+  0.15,
+  0.15
+ ],
+ "ORTAK_OZELLIKLER": {
+  "R": [
+   "Total Length of Fwd Packets",
+   "Total Length of Bwd Packets",
+   "Packet Length Mean",
+   "Average Packet Size"
+  ],
+  "G": [
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow Packets/s"
+  ],
+  "B": [
+   "Destination Port",
+   "SYN Flag Count",
+   "ACK Flag Count",
+   "Init_Win_bytes_forward"
+  ]
+ },
+ "RP_EPS_ADAYLARI": [
+  0.05,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "RP_EPS": null,
+ "GAF_RP_OZELLIKLERI": [
+  "Flow IAT Mean"
+ ],
+ "BATCH": 32,
+ "EPOCH": 30,
+ "LR": 0.001,
+ "SABIR": null,
+ "SINIF_AGIRLIKLI_KAYIP": false,
+ "OMURGALAR": [
+  "resnet18"
+ ],
+ "GOREVLER": [
+  "ikili",
+  "coklu"
+ ],
+ "SADECE": [
+  "__GAF",
+  "__RP",
+  "Fusion",
+  "Adaptive"
+ ],
+ "REFERANS_PENCERE_LISTESI": "/content/drive/MyDrive/BMT426/cikti_sinif_ici/tablolar/pencere_listesi.csv",
+ "TOHUM": 42
+}

@@ -1,0 +1,25 @@
+Yöntem,Dilim,Pencere,Accuracy
+RGB (ResNet18),0 (hiç ortak akış yok),811,0.9852
+RGB (ResNet18),0–%25,660,1.0
+RGB (ResNet18),%25–%50,457,1.0
+RGB (ResNet18),%50 üstü,1442,0.9976
+Concatenation Fusion (ResNet18),0 (hiç ortak akış yok),811,0.9871
+Concatenation Fusion (ResNet18),0–%25,660,1.0
+Concatenation Fusion (ResNet18),%25–%50,457,1.0
+Concatenation Fusion (ResNet18),%50 üstü,1442,0.9983
+Equal Weight Fusion (ResNet18),0 (hiç ortak akış yok),811,0.9871
+Equal Weight Fusion (ResNet18),0–%25,660,1.0
+Equal Weight Fusion (ResNet18),%25–%50,457,0.9989
+Equal Weight Fusion (ResNet18),%50 üstü,1442,0.999
+Adaptive Fusion (ResNet18),0 (hiç ortak akış yok),811,0.9864
+Adaptive Fusion (ResNet18),0–%25,660,1.0
+Adaptive Fusion (ResNet18),%25–%50,457,1.0
+Adaptive Fusion (ResNet18),%50 üstü,1442,0.9684
+LightGBM,0 (hiç ortak akış yok),811,0.9877
+LightGBM,0–%25,660,0.9742
+LightGBM,%25–%50,457,0.9978
+LightGBM,%50 üstü,1442,0.9972
+CatBoost,0 (hiç ortak akış yok),811,0.9864
+CatBoost,0–%25,660,0.9742
+CatBoost,%25–%50,457,0.9978
+CatBoost,%50 üstü,1442,0.9983

@@ -1,0 +1,3 @@
+Yöntem,Accuracy,Macro F1,FPR
+En başarılı tek görüntü modeli (GAF),0.9071,0.7951,0.0267
+Önerilen adaptif füzyon,0.9961,0.8493,0.0008

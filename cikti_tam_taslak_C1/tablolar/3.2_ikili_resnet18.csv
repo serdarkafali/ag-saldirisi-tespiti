@@ -1,0 +1,4 @@
+Yöntem,Accuracy,Precision,Recall,Macro F1
+RGB + ResNet18,,,,
+GAF + ResNet18,0.9466,0.9868,0.9295,0.943
+RP + ResNet18,0.8662,0.9689,0.8184,0.8613

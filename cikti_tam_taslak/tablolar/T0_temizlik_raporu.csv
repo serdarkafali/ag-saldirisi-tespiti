@@ -1,0 +1,11 @@
+,Değer
+Ham satır,3119345
+Etiketi boş satır silindi,288602
+Zamanı okunamayan satır silindi,0
+Sonsuz (inf) değer içeren satır,2867
+Eksik/sonsuz değerli satır silindi,2867
+Tekrarlı satır silindi,115962
+Şema doğrulaması,"8 dosya, hepsinde 85 sütun; Timestamp, Flow ID, Source IP, Label mevcut"
+Atılan sütunlar,"Fwd Header Length.1, Bwd PSH Flags, Bwd URG Flags, Fwd Avg Bytes/Bulk, Fwd Avg Packets/Bulk, Fwd Avg Bulk Rate, Bwd Avg Bytes/Bulk, Bwd Avg Packets/Bulk, Bwd Avg Bulk Rate"
+Kalan özellik sayısı,70
+Temiz satır,2711914

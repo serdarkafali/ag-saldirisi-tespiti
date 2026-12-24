@@ -1,0 +1,7 @@
+Görev,Yöntem,Görüntü dönüşüm (ms/pencere),Eğitim süresi (dk),Tahmin (ms/pencere)
+ikili,GAF (resnet18),0.0225,5.4504,0.1464
+ikili,RP (resnet18),0.0041,5.4811,0.1444
+ikili,Adaptive Fusion (resnet18),0.0509,15.741,0.4264
+coklu,GAF (resnet18),0.0225,5.4239,0.145
+coklu,RP (resnet18),0.0041,5.3821,0.144
+coklu,Adaptive Fusion (resnet18),0.0509,16.0718,0.4208

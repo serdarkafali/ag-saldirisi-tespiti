@@ -1,0 +1,13 @@
+Yöntem,Tohum,Kayıp,Accuracy,Macro F1,Botnet doğru,Web Attack doğru,Normal yanlış alarm
+RGB,42,agirliksiz (ana),0.9955,0.8428,0/9,10/10,2/1200
+RGB,42,sinif agirlikli (ek),0.9908,0.7834,0/9,10/10,2/1200
+RGB,7,agirliksiz (ana),0.9958,0.8486,0/9,10/10,1/1200
+RGB,7,sinif agirlikli (ek),0.989,0.7736,0/9,10/10,2/1200
+Concatenation Fusion,42,agirliksiz (ana),0.9958,0.8467,0/9,10/10,1/1200
+Concatenation Fusion,42,sinif agirlikli (ek),0.9955,0.8422,0/9,10/10,4/1200
+Concatenation Fusion,7,agirliksiz (ana),0.9955,0.8295,0/9,9/10,2/1200
+Concatenation Fusion,7,sinif agirlikli (ek),0.9955,0.8372,0/9,10/10,3/1200
+Adaptive Fusion,42,agirliksiz (ana),0.9979,0.9847,9/9,9/10,2/1200
+Adaptive Fusion,42,sinif agirlikli (ek),0.9929,0.9248,9/9,10/10,3/1200
+Adaptive Fusion,7,agirliksiz (ana),0.9955,0.8304,0/9,10/10,1/1200
+Adaptive Fusion,7,sinif agirlikli (ek),0.9855,0.8378,0/9,10/10,5/1200

@@ -1,0 +1,10 @@
+Kategori,egitim,dogrulama,test,Toplam
+Botnet,43,9,9,61
+Brute Force,261,56,56,373
+DDoS,2800,600,600,4000
+Diğer,1,0,0,1
+DoS,4362,935,933,6230
+Normal,5601,1199,1200,8000
+PortScan,2623,562,562,3747
+Web Attack,47,10,10,67
+Toplam,15738,3371,3370,22479

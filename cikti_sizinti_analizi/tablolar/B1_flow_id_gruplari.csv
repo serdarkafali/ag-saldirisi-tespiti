@@ -1,0 +1,10 @@
+Kategori,Pencere,Grup_sayisi,En_buyuk_grup_payi
+Botnet,61.0,39.0,0.131
+Brute Force,373.0,1.0,1.0
+DDoS,4000.0,494.0,0.806
+Diğer,1.0,1.0,1.0
+DoS,6230.0,1.0,1.0
+Normal,8000.0,719.0,0.903
+PortScan,3747.0,3425.0,0.081
+Web Attack,67.0,1.0,1.0
+TÜMÜ,22479.0,4675.0,0.775
